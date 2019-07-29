@@ -44,7 +44,7 @@ export CGO_ENABLED=1
 Then you need to install the dependencies for both the frontend and the backend.
 You can do that by running `npm install` from the `/ngnote/` folder and then `go get` from the `/src/gonote/` folder.
 
-You'll need to recompile the sqlite library to enable some features. You need to move into the folder: `/src/github.com/mattn/go-sqlite3/`; and run the following command: `go build --tags "sqlite_foreign_keys sqlite_fts5"`. This command enable full text search and foreign keys in SQLite database.
+You'll need to recompile the sqlite library to enable some features. You need to move into the folder: `/src/github.com/mattn/go-sqlite3/`; and run the following command: `go build --tags "sqlite_foreign_keys"`. This command enable foreign keys in SQLite database.
 
 You need to build the frontend using the command `npx ng build` or `npx ng build --prod` from the `/ngnote/` folder and move the files located in `/ngnote/dist/` in the `/src/gonote/builtin/` folder.
 
